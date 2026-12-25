@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>MediaSpy</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Fri, 25 Dec 2026 18:17:19 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## MediaSpy 1.1
+
+- **New:** MediaSpy tells you when a new version is out and installs it for you. It looks once a day. You can switch that off, or check yourself, in the MediaSpy menu.
+]]></description>
+            <enclosure url="https://github.com/halebop17/media-spy/releases/download/v1.1/MediaSpy-1.1.dmg" type="application/octet-stream" sparkle:edSignature="A4lnUeXe0LPowpazxeOOOzHbTUb0KgZct7S2pxFWcrohsJ1/mZEDcCaDW5qjrNaSZpOa9TaRyLqK9OqnwMviAQ==" length="7063640"/>
+        </item>
+    </channel>
+</rss>
